@@ -1,4 +1,4 @@
-# CDISC safety reporting pipeline
+# Clinical trial safety reporting pipeline (CDISC)
 
 A clinical trial safety reporting pipeline in R: SDTM data are turned into
 ADaM analysis datasets with [admiral](https://pharmaverse.github.io/admiral/),
